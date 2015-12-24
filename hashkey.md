@@ -1,8 +1,8 @@
 > Welcome to the postAll wiki!
 get Android hash key code:
 
-`PackageInfo info;
-        try {
+`Packa# geInfo info;
+      ##   try {
             info = getPackageManager().getPackageInfo("com.dnhthoi.postall", PackageManager.GET_SIGNATURES);
             for (Signature signature : info.signatures) {
                 MessageDigest md;
