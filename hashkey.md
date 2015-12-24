@@ -1,7 +1,7 @@
 Welcome to the postAll wiki!
 get Android hash key code:
 
-> PackageInfo info;
+`PackageInfo info;
         try {
             info = getPackageManager().getPackageInfo("com.dnhthoi.postall", PackageManager.GET_SIGNATURES);
             for (Signature signature : info.signatures) {
@@ -18,4 +18,4 @@ get Android hash key code:
             Log.e("no such an algorithm", e.toString());
         } catch (Exception e) {
             Log.e("exception", e.toString());
-        }
+        }`
