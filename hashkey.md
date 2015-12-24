@@ -1,4 +1,4 @@
-Welcome to the postAll wiki!
+> Welcome to the postAll wiki!
 get Android hash key code:
 
 `PackageInfo info;
